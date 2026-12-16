@@ -1,0 +1,1 @@
+Add the official UIL logo and approved Denim Night photographs here. Replace sample image URLs in app/page.tsx before publishing.

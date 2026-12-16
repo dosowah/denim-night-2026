@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+:root {
+  --green: #249e49;
+  --deep-green: #0f4f26;
+  --violet: #a83f91;
+  --ink: #171b18;
+  --muted: #707771;
+  --paper: #fbfaf7;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: Arial, Helvetica, sans-serif; }
+button, input, textarea, select { font: inherit; }
+::selection { background: #d7efdc; color: var(--deep-green); }
+
+.display-font { font-family: Georgia, "Times New Roman", serif; letter-spacing: -.045em; }
+.eyebrow { font-size: 10px; letter-spacing: .24em; text-transform: uppercase; font-weight: 700; }
+.section-shell { width: min(1120px, calc(100% - 40px)); margin-inline: auto; }
+.section-pad { padding: 104px 0; }
+.section-title { font-family: Georgia, "Times New Roman", serif; font-size: clamp(42px, 7vw, 76px); line-height: .98; letter-spacing: -.055em; }
+.soft-line { height: 1px; background: rgba(15,79,38,.16); }
+.dn-button { display: inline-flex; align-items: center; justify-content: center; gap: 10px; border-radius: 999px; background: var(--deep-green); color: white; padding: 14px 22px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; font-weight: 700; transition: transform .2s, background .2s; }
+.dn-button:hover { transform: translateY(-2px); background: var(--green); }
+.dn-button.light { background: white; color: var(--deep-green); }
+.dn-button.outline { background: transparent; border: 1px solid rgba(255,255,255,.65); color: white; }
+.nav-glass { background: rgba(251,250,247,.88); backdrop-filter: blur(18px); border: 1px solid rgba(15,79,38,.1); box-shadow: 0 10px 35px rgba(20,30,20,.08); }
+.hero-image { background-image: linear-gradient(90deg, rgba(8,24,14,.78), rgba(8,24,14,.15)), url("https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=2200&q=90"); background-position: center; background-size: cover; }
+.denim-texture { background-color: #183d5a; background-image: repeating-linear-gradient(0deg, rgba(255,255,255,.035) 0px, rgba(255,255,255,.035) 1px, transparent 1px, transparent 4px), repeating-linear-gradient(90deg, rgba(0,0,0,.06) 0px, rgba(0,0,0,.06) 1px, transparent 1px, transparent 5px); }
+.card-shadow { box-shadow: 0 22px 60px rgba(12,35,22,.12); }
+.nav-item { display:flex; flex-direction:column; align-items:center; gap:4px; color:#69736b; font-size:9px; letter-spacing:.04em; min-width:52px; }
+.nav-item.active { color:var(--deep-green); }
+.nav-item.active svg { color:var(--green); }
+.field { width:100%; border:1px solid #d9dfd8; border-radius:12px; background:white; padding:13px 14px; outline:none; color:var(--ink); }
+.field:focus { border-color:var(--green); box-shadow:0 0 0 3px rgba(36,158,73,.1); }
+@media (max-width: 640px) {
+  .section-pad { padding: 76px 0; }
+  .section-shell { width: min(100% - 32px, 1120px); }
+}
