@@ -91,20 +91,19 @@ export default function Home() {
     <main className="pb-24">
       <AnimatePresence>
         {!opened && (
-          <motion.div className="fixed inset-0 z-[100] flex items-center justify-center bg-[#0f4f26] px-6 text-center text-white"
+          <motion.div className="invitation-opening fixed inset-0 z-[100] flex items-center justify-center px-6 text-center"
             initial={{ opacity: 1 }} exit={{ opacity: 0, scale: 1.04 }} transition={{ duration: .8 }}>
             <div className="absolute inset-0 opacity-20 denim-texture" />
             <motion.div className="relative max-w-md" initial={{ y: 24, opacity: 0 }} animate={{ y: 0, opacity: 1 }} transition={{ delay: .25 }}>
-              <div className="mx-auto mb-8 flex h-24 w-24 items-center justify-center rounded-full border border-white/50 bg-white/10 shadow-2xl">
-                <span className="display-font text-4xl">DN</span>
-              </div>
-              <p className="eyebrow text-white/70">UNIQUE INSURANCE LTD PRESENTS</p>
-              <h1 className="display-font mt-4 text-6xl sm:text-7xl">Denim<br/><i>Night</i></h1>
-              <p className="mt-5 text-xs tracking-[.28em] text-white/75">18 · 12 · 26 &nbsp; / &nbsp; UIL HEAD OFFICE</p>
-              <button onClick={() => setOpened(true)} className="mt-10 inline-flex items-center gap-3 rounded-full bg-white px-7 py-4 text-xs font-bold uppercase tracking-[.16em] text-[#0f4f26] transition hover:scale-105">
-                <Sparkles size={16}/> Unveil your invitation <ArrowRight size={16}/>
+              <div className="mx-auto mb-5 w-full max-w-[260px]"><img src="/uil-logo-from-flyer.png" alt="Unique Insurance Limited" className="w-full object-contain" /></div>
+              <p className="eyebrow text-[#0f4f26]">INVITES YOU TO CELEBRATE</p>
+              <h1 className="display-font mt-4 text-6xl leading-[.88] text-[#153552] sm:text-7xl">Denim<br/><i className="text-[#a83f91]">Night</i></h1>
+              <p className="mt-5 text-xs font-semibold tracking-[.2em] text-[#0f4f26]">18 DECEMBER 2026 &nbsp; · &nbsp; UIL HEAD OFFICE</p>
+              <p className="mt-5 text-sm italic text-[#153552]">Celebrating success in one night, be you and own the night.</p>
+              <button onClick={() => setOpened(true)} className="dn-button mt-9">
+                <Sparkles size={16}/> Open your invitation <ArrowRight size={16}/>
               </button>
-              <p className="mt-6 text-[10px] tracking-widest text-white/50">A NIGHT TO CELEBRATE US</p>
+              <p className="mt-6 text-[10px] tracking-[.18em] text-[#738397]">WHITE ON DENIM · A FESTIVE CELEBRATION</p>
             </motion.div>
           </motion.div>
         )}
@@ -117,14 +116,15 @@ export default function Home() {
           </button>
         </div>
         <div className="section-shell relative z-[1] pb-24 pt-32">
-          <p className="eyebrow mb-6 text-white/70">UNIQUE INSURANCE LTD. &nbsp; PRESENTS</p>
-          <h1 className="display-font max-w-4xl text-7xl leading-[.82] sm:text-9xl">DENIM<br/><i className="font-normal">NIGHT.</i></h1>
-          <p className="mt-8 max-w-lg text-sm leading-7 text-white/85 sm:text-base">Celebrating success in one night.<br/>Be you and own the night.</p>
-          <div className="mt-10 flex flex-wrap items-center gap-x-7 gap-y-3 text-[10px] font-bold tracking-[.18em]">
+          <img src="/uil-logo-from-flyer.png" alt="Unique Insurance Limited" className="hero-logo mb-8 w-[230px] max-w-full"/>
+          <p className="eyebrow mb-5 text-[#0f4f26]">YOU ARE INVITED TO</p>
+          <h1 className="display-font max-w-4xl text-7xl leading-[.82] text-[#153552] sm:text-9xl">DENIM<br/><i className="font-normal text-[#a83f91]">NIGHT.</i></h1>
+          <p className="mt-8 max-w-lg text-sm leading-7 text-[#153552] sm:text-base">Celebrating success in one night.<br/>Be you and own the night.</p>
+          <div className="mt-10 flex flex-wrap items-center gap-x-7 gap-y-3 text-[10px] font-bold tracking-[.18em] text-[#0f4f26]">
             <span className="flex items-center gap-2"><CalendarDays size={14}/> 18 DECEMBER 2026</span>
             <span className="flex items-center gap-2"><MapPin size={14}/> UIL HEAD OFFICE</span>
           </div>
-          <a href="#year-in-review" className="mt-14 inline-flex items-center gap-3 text-[10px] uppercase tracking-[.2em] text-white/70">Scroll to explore <ArrowDown size={15}/></a>
+          <a href="#year-in-review" className="mt-14 inline-flex items-center gap-3 text-[10px] uppercase tracking-[.2em] text-[#153552]">Scroll to explore <ArrowDown size={15}/></a>
         </div>
         <div className="absolute bottom-0 right-0 h-44 w-44 translate-x-1/3 translate-y-1/3 rounded-full border border-white/20" />
       </header>
